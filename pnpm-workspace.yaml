@@ -9,7 +9,7 @@ nodeLinker: isolated
 shamefullyHoist: false
 saveExact: true
 overrides:
-  undici-types: 8.13.1
+  undici-types: 8.14.0
 strictPeerDependencies: true
 autoInstallPeers: true
 allowBuilds:
