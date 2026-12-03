@@ -4,12 +4,13 @@
 # yamllint disable rule:line-length
 name: pr-title-lint
 'on':
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - reopened
       - edited
       - synchronize
+permissions: {}
 jobs:
   pr-title-lint:
     runs-on: ubuntu-slim
