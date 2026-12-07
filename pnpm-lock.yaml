@@ -222,20 +222,20 @@ importers:
         specifier: 77.0.0
         version: 77.0.0(eslint@10.16.0(supports-color@7.2.0))
       globals:
-        specifier: 17.14.0
-        version: 17.14.0
+        specifier: 17.15.0
+        version: 17.15.0
       lefthook:
         specifier: 2.2.4
         version: 2.2.4
       npm-package-json-lint:
-        specifier: 11.1.0
-        version: 11.1.0(supports-color@7.2.0)
+        specifier: 11.4.0
+        version: 11.4.0(supports-color@7.2.0)
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       prettier-plugin-jsdoc:
         specifier: 1.8.1
-        version: 1.8.1(prettier@3.10.1)(supports-color@7.2.0)
+        version: 1.8.1(prettier@3.10.2)(supports-color@7.2.0)
       sort-package-json:
         specifier: 4.1.0
         version: 4.1.0
@@ -1571,8 +1571,8 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globby@11.1.0:
@@ -1618,6 +1618,10 @@ packages:
 
   ignore@7.0.16:
     resolution: {integrity: sha512-52N+Y4HRMOJmbLmr+DqO4iSRyyB7N52gm7PWCT6h0p978+oKbqHCB7gIJIwZvBUsjlSdWbrBFqUSmIFNZMpn0A==}
+    engines: {node: '>= 4'}
+
+  ignore@7.0.17:
+    resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
   imurmurhash@0.1.4:
@@ -2033,8 +2037,8 @@ packages:
     resolution: {integrity: sha512-p2W1sgqij3zMMyRC067Dg16bfzVH+w7hyegmpIvZ4JNjqtGOVAIvLmjBx3yP7YTe9vKJgkoNOPjwQGogDoMXFA==}
     engines: {node: '>=10'}
 
-  npm-package-json-lint@11.1.0:
-    resolution: {integrity: sha512-c8hGQJs+KhjkumuDhf/2NghjXCpClaL0fGIWLcCaaINCxHa8vxpVtVOxii1PwoN8FpiTBo1qC73UbxTRxEJvKQ==}
+  npm-package-json-lint@11.4.0:
+    resolution: {integrity: sha512-KXWKEnr+Lai5BsT8o1l6Hsz4oYazzn1QzOQwCV0moJTb49LgY3CvdaEXkupxone+bIWRjmHrlVGir2HFEHfXlA==}
     engines: {node: '>=22.0.0', npm: '>=10.0.0'}
     hasBin: true
 
@@ -2150,8 +2154,8 @@ packages:
     peerDependencies:
       prettier: ^3.0.0
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3561,7 +3565,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.16.0(supports-color@7.2.0)
       find-up-simple: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -3720,7 +3724,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globby@11.1.0:
     dependencies:
@@ -3760,6 +3764,8 @@ snapshots:
   ignore@5.3.2: {}
 
   ignore@7.0.16: {}
+
+  ignore@7.0.17: {}
 
   imurmurhash@0.1.4: {}
 
@@ -4204,13 +4210,13 @@ snapshots:
       semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
-  npm-package-json-lint@11.1.0(supports-color@7.2.0):
+  npm-package-json-lint@11.4.0(supports-color@7.2.0):
     dependencies:
       chalk: 4.1.2
       cosmiconfig: 10.0.1
       debug: 4.4.3(supports-color@7.2.0)
       globby: 11.1.0
-      ignore: 7.0.16
+      ignore: 7.0.17
       jsonc-parser: 3.3.1
       meow: 9.0.0
       minimatch: 11.0.9
@@ -4302,16 +4308,16 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-jsdoc@1.8.1(prettier@3.10.1)(supports-color@7.2.0):
+  prettier-plugin-jsdoc@1.8.1(prettier@3.10.2)(supports-color@7.2.0):
     dependencies:
       binary-searching: 2.0.5
       comment-parser: 1.4.9
       mdast-util-from-markdown: 2.1.0(supports-color@7.2.0)
-      prettier: 3.10.1
+      prettier: 3.10.2
     transitivePeerDependencies:
       - supports-color
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-ms@7.0.1:
     dependencies:
